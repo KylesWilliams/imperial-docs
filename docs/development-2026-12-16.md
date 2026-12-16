@@ -37,3 +37,7 @@ No live Garry's Mod or dedicated server validation has taken place. Use the stag
 - [Imperial Asset Manager v0.3.0](https://github.com/KylesWilliams/imperial-asset-manager): optional read-only VMT texture reference scanning, local-addon resolution, case mismatches and skipped-file reporting. This is a heuristic; it does not resolve mounted assets or full KeyValues syntax.
 
 Before combined staging tests, exercise migration re-runs and forced rollback with a disposable database, and inspect material reports against known fixture assets. Do not deploy previews to production simply because CI passes.
+
+## Fifth development batch
+
+[Imperial Discord Bridge v0.1.0](https://github.com/KylesWilliams/imperial-discord-bridge) is now initialized with an opt-in outbound webhook queue, bounded delivery attempts, local secret configuration, disabled mentions and mocked queue tests. There is no inbound bot or automatic player logging. Live Discord/GMod testing is pending.
