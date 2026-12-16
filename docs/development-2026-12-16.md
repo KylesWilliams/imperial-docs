@@ -14,3 +14,11 @@ Six standalone tools have received incremental source and regression-test update
 Consult the linked repositories' Actions pages for current CI status. Automated tests are not evidence of production security or verified game compatibility. No private server code, proprietary assets or adoption claims are included.
 
 Next: live staging validation, fixes, release packaging and community feedback before broader feature expansion.
+
+## Second development batch
+
+- [Imperial UI](https://github.com/KylesWilliams/imperial-ui): themed native text entry and dropdown, context-menu helper, scrollable demo and guarded confirmation callback.
+- [Imperial Model Tools](https://github.com/KylesWilliams/imperial-model-tools): extra QC animation sequences, external animation includes, example animated character manifest and regression tests. No rigging, Blender integration or engine compilation verification.
+- [Imperial DevKit](https://github.com/KylesWilliams/imperial-devkit): explicit per-channel payload-bit counters, reset/report commands and entity class aggregation. No automatic packet interception or wire-bandwidth measurement.
+
+These changes are development previews on main. Consult each Actions page for validation; engine acceptance remains outstanding.
