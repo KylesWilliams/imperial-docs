@@ -6,7 +6,7 @@ A collection of independent Garry's Mod and Source Engine developer tools. Most 
 
 | Project | Technology | Current scope |
 |---|---|---|
-| [imperial-model-tools](https://github.com/KylesWilliams/imperial-model-tools) | Python | QC generation, animated manifests and SMD skeleton audits |
+| [imperial-model-tools](https://github.com/KylesWilliams/imperial-model-tools) | Python | QC generation, SMD skeleton audits and optional Blender mesh preflight |
 | [imperial-devkit](https://github.com/KylesWilliams/imperial-devkit) | GLua | Opt-in instrumentation, network counters and entity aggregation |
 | [imperial-ui](https://github.com/KylesWilliams/imperial-ui) | GLua | Client VGUI components, form controls and menus |
 | [imperial-test](https://github.com/KylesWilliams/imperial-test) | Lua / GLua | Synchronous runner, structural assertions, JSON reports |
@@ -14,7 +14,7 @@ A collection of independent Garry's Mod and Source Engine developer tools. Most 
 | [imperial-localization](https://github.com/KylesWilliams/imperial-localization) | Lua / GLua | Translation catalogs, regional fallback and plural variants |
 | [imperial-asset-manager](https://github.com/KylesWilliams/imperial-asset-manager) | Python | Read-only inventory, duplicate audit and literal VMT texture references |
 | [imperial-database](https://github.com/KylesWilliams/imperial-database) | GLua | SQLite key-value store, bounded transactions and versioned migrations |
-| [imperial-net](https://github.com/KylesWilliams/imperial-net) | GLua | Bounded bidirectional messages and registration schema validation |
+| [imperial-net](https://github.com/KylesWilliams/imperial-net) | GLua | Bounded bidirectional messages, schema validation and request/response RPC |
 | [imperial-loading](https://github.com/KylesWilliams/imperial-loading) | HTML | Loading page |
 | [imperial-discord-bridge](https://github.com/KylesWilliams/imperial-discord-bridge) | GLua | Opt-in server-only Discord webhook queue |
 
