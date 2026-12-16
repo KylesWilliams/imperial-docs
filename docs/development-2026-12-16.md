@@ -30,3 +30,10 @@ These changes are development previews on main. Consult each Actions page for va
 - [Imperial Model Tools](https://github.com/KylesWilliams/imperial-model-tools): read-only SMD hierarchy comparison by bone and parent names.
 
 No live Garry's Mod or dedicated server validation has taken place. Use the staging integration guide when a disposable server is available.
+
+## Fourth development batch
+
+- [Imperial Database v0.3.0](https://github.com/KylesWilliams/imperial-database): append-only SQLite schema migrations, per-version transactions, recorded version numbers, repeat-run skipping, rollback and mocked regression tests. Migration definitions are trusted developer SQL; historical checksums, MySQL and live engine tests remain pending.
+- [Imperial Asset Manager v0.3.0](https://github.com/KylesWilliams/imperial-asset-manager): optional read-only VMT texture reference scanning, local-addon resolution, case mismatches and skipped-file reporting. This is a heuristic; it does not resolve mounted assets or full KeyValues syntax.
+
+Before combined staging tests, exercise migration re-runs and forced rollback with a disposable database, and inspect material reports against known fixture assets. Do not deploy previews to production simply because CI passes.
