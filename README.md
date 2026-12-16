@@ -6,9 +6,9 @@ A collection of independent Garry's Mod and Source Engine developer tools. Most 
 
 | Project | Technology | Current scope |
 |---|---|---|
-| [imperial-model-tools](https://github.com/KylesWilliams/imperial-model-tools) | Python | QC generation and asset checks |
-| [imperial-devkit](https://github.com/KylesWilliams/imperial-devkit) | GLua | Opt-in instrumentation |
-| [imperial-ui](https://github.com/KylesWilliams/imperial-ui) | GLua | Client VGUI components |
+| [imperial-model-tools](https://github.com/KylesWilliams/imperial-model-tools) | Python | QC generation, animated manifests and SMD skeleton audits |
+| [imperial-devkit](https://github.com/KylesWilliams/imperial-devkit) | GLua | Opt-in instrumentation, network counters and entity aggregation |
+| [imperial-ui](https://github.com/KylesWilliams/imperial-ui) | GLua | Client VGUI components, form controls and menus |
 | [imperial-test](https://github.com/KylesWilliams/imperial-test) | Lua / GLua | Synchronous runner, structural assertions, JSON reports |
 | [imperial-cli](https://github.com/KylesWilliams/imperial-cli) | Python | Realm-specific scaffolds, ZIP preview and packaging |
 | [imperial-localization](https://github.com/KylesWilliams/imperial-localization) | Lua / GLua | Translation catalogs, regional fallback and plural variants |
@@ -25,6 +25,7 @@ Discord Bridge is planned; repository creation is pending.
 - [Compatibility and validation](docs/compatibility.md)
 - [Architecture and trust boundaries](docs/architecture.md)
 - [Contributing](docs/contributing.md)
+- [Staging integration checklist](docs/staging-integration.md)
 - [Development update: v0.2.0 previews](docs/development-2026-12-16.md)
 
 Use each repository's README and Actions tab as the source of truth for its actual features and validation. The ecosystem is not a production-certified framework and has no verified adoption figures at this time. No private Imperial server code or proprietary assets are part of these docs.
