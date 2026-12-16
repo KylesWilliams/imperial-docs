@@ -1,21 +1,31 @@
-# Imperial Docs
+# Imperial Open Source Documentation
 
-**Status: Planning / pre-alpha. No working implementation or released package yet.**
+**Development documentation · English · MIT**
 
-Central documentation, integration guides and compatibility notes for the Imperial Open Source developer tools.
+A collection of independent Garry's Mod and Source Engine developer tools. Most libraries are early development previews; the loading page is a separate web project.
 
-## Planned scope
+| Project | Technology | Current scope |
+|---|---|---|
+| [imperial-model-tools](https://github.com/KylesWilliams/imperial-model-tools) | Python | QC generation and asset checks |
+| [imperial-devkit](https://github.com/KylesWilliams/imperial-devkit) | GLua | Opt-in instrumentation |
+| [imperial-ui](https://github.com/KylesWilliams/imperial-ui) | GLua | Client VGUI components |
+| [imperial-test](https://github.com/KylesWilliams/imperial-test) | Lua / GLua | Synchronous test runner |
+| [imperial-cli](https://github.com/KylesWilliams/imperial-cli) | Python | Addon scaffold and ZIP packaging |
+| [imperial-localization](https://github.com/KylesWilliams/imperial-localization) | Lua / GLua | Translation catalogs |
+| [imperial-asset-manager](https://github.com/KylesWilliams/imperial-asset-manager) | Python | Read-only asset inventory |
+| [imperial-database](https://github.com/KylesWilliams/imperial-database) | GLua | SQLite key-value store |
+| [imperial-net](https://github.com/KylesWilliams/imperial-net) | GLua | Bounded client-to-server messages |
+| [imperial-loading](https://github.com/KylesWilliams/imperial-loading) | HTML | Loading page |
 
-- Central project directory and installation guides
-- Version and compatibility notes linked to verified tests
-- Contribution guidelines and integration examples
+Discord Bridge is planned; repository creation is pending.
 
-## First milestone
+## Guides
 
-Every published tool has an accurate status, installation link and known limitations; links are checked automatically.
+- [Getting started](docs/getting-started.md)
+- [Compatibility and validation](docs/compatibility.md)
+- [Architecture and trust boundaries](docs/architecture.md)
+- [Contributing](docs/contributing.md)
 
-See [ROADMAP.md](ROADMAP.md) for the implementation plan. Please do not treat this repository as an installable package until the first working preview is published and tested.
+Use each repository's README and Actions tab as the source of truth for its actual features and validation. The ecosystem is not a production-certified framework and has no verified adoption figures at this time. No private Imperial server code or proprietary assets are part of these docs.
 
-Part of Imperial Open Source. Independent community project; not affiliated with Facepunch, Valve or Discord. No private Imperial server code or proprietary assets are included.
-
-Existing companion tools: [Model Tools](https://github.com/KylesWilliams/imperial-model-tools), [DevKit](https://github.com/KylesWilliams/imperial-devkit), [UI](https://github.com/KylesWilliams/imperial-ui).
+Independent community projects, not affiliated with Facepunch, Valve or Discord.
