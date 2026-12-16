@@ -12,9 +12,9 @@ A collection of independent Garry's Mod and Source Engine developer tools. Most 
 | [imperial-test](https://github.com/KylesWilliams/imperial-test) | Lua / GLua | Synchronous runner, structural assertions, JSON reports |
 | [imperial-cli](https://github.com/KylesWilliams/imperial-cli) | Python | Realm-specific scaffolds, ZIP preview and packaging |
 | [imperial-localization](https://github.com/KylesWilliams/imperial-localization) | Lua / GLua | Translation catalogs, regional fallback and plural variants |
-| [imperial-asset-manager](https://github.com/KylesWilliams/imperial-asset-manager) | Python | Read-only inventory, category summaries and duplicate audit |
-| [imperial-database](https://github.com/KylesWilliams/imperial-database) | GLua | SQLite key-value store and bounded transaction batches |
-| [imperial-net](https://github.com/KylesWilliams/imperial-net) | GLua | Bounded client-to-server messages and registration schema validation |
+| [imperial-asset-manager](https://github.com/KylesWilliams/imperial-asset-manager) | Python | Read-only inventory, duplicate audit and literal VMT texture references |
+| [imperial-database](https://github.com/KylesWilliams/imperial-database) | GLua | SQLite key-value store, bounded transactions and versioned migrations |
+| [imperial-net](https://github.com/KylesWilliams/imperial-net) | GLua | Bounded bidirectional messages and registration schema validation |
 | [imperial-loading](https://github.com/KylesWilliams/imperial-loading) | HTML | Loading page |
 
 Discord Bridge is planned; repository creation is pending.
