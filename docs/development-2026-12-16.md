@@ -62,3 +62,9 @@ All changes are development previews. The staging test plan remains the acceptan
 ## Imperial Loading redesign
 
 [Imperial Loading](https://github.com/KylesWilliams/imperial-loading) now has an original, theme-neutral static interface with three palettes, English/Turkish labels, editable configuration and client-reported file counts. The former Jedi vs Sith page is preserved on the legacy-jedi-vs-sith branch; it is not part of the new MIT-licensed interface. Browser demo mode is explicit. No external assets or SteamID tracking are required. Node callback tests are included; actual browser rendering, hosting and game callback delivery remain unverified.
+
+## Compiler and MySQL preview
+
+- Imperial Database v0.4.0: optional async MySQLOO 9 prepared-statement store, explicit caller-managed connection, set/get/delete and per-store pending query limit. MySQL migrations and transactions are not implemented; mock tests do not verify actual driver behavior.
+- Imperial Model Tools v0.4.0: explicit local StudioMDL command with default dry run, execution opt-in, timeout and diagnostic report. Use trusted QC inputs and staging game directories; the compiler may overwrite model outputs. No real compiler has been run.
+- Imperial UI v0.4.0: copied custom palettes and anchored opt-in progress HUD widgets, with pure layout tests. Runtime rendering is unverified.
