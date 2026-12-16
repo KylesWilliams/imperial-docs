@@ -58,3 +58,7 @@ Next acceptance: run an authorized RPC round trip and rejection/timeout on an is
 - [Imperial Test v0.3.0](https://github.com/KylesWilliams/imperial-test): scoped synchronous table-member mocks with error-safe restoration and argument-aware spies.
 
 All changes are development previews. The staging test plan remains the acceptance gate; game and Blender runtime validation are not yet performed.
+
+## Imperial Loading redesign
+
+[Imperial Loading](https://github.com/KylesWilliams/imperial-loading) now has an original, theme-neutral static interface with three palettes, English/Turkish labels, editable configuration and client-reported file counts. The former Jedi vs Sith page is preserved on the legacy-jedi-vs-sith branch; it is not part of the new MIT-licensed interface. Browser demo mode is explicit. No external assets or SteamID tracking are required. Node callback tests are included; actual browser rendering, hosting and game callback delivery remain unverified.
