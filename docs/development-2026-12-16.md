@@ -50,3 +50,11 @@ Before combined staging tests, exercise migration re-runs and forced rollback wi
 - [Imperial Model Tools v0.3.0](https://github.com/KylesWilliams/imperial-model-tools): optional Blender mesh audit panel, local JSON report of material slots, bone hierarchy summary and vertex influence/weight anomalies; calculation tests use mock objects. Real Blender installation and Source compilation remain unverified.
 
 Next acceptance: run an authorized RPC round trip and rejection/timeout on an isolated GMod server; install the Blender audit add-on and compare a known fixture mesh report against the Blender UI. Neither live acceptance test has been performed.
+
+## Localization, diagnostics and test helpers
+
+- [Imperial Localization v0.3.0](https://github.com/KylesWilliams/imperial-localization): explicit bounded local JSON catalog loading, injectable decoder and dictionary exports. No automatic download or network synchronization.
+- [Imperial DevKit v0.3.0](https://github.com/KylesWilliams/imperial-devkit): bounded frame-time sample windows, mean/P50/P95/P99 summaries, visible-panel sampling and periodic local refresh. Not a server latency or whole-session benchmark.
+- [Imperial Test v0.3.0](https://github.com/KylesWilliams/imperial-test): scoped synchronous table-member mocks with error-safe restoration and argument-aware spies.
+
+All changes are development previews. The staging test plan remains the acceptance gate; game and Blender runtime validation are not yet performed.
