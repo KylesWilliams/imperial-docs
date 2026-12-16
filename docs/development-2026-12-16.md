@@ -43,3 +43,10 @@ Before combined staging tests, exercise migration re-runs and forced rollback wi
 [Imperial Discord Bridge v0.1.0](https://github.com/KylesWilliams/imperial-discord-bridge) is now initialized with an opt-in outbound webhook queue, bounded delivery attempts, local secret configuration, disabled mentions and mocked queue tests. There is no inbound bot or automatic player logging. Live Discord/GMod testing is pending.
 
 - [Imperial CLI v0.3.0](https://github.com/KylesWilliams/imperial-cli): local GMA packaging through a user-selected trusted GMad executable, temporary addon staging, generated metadata, no overwrite and no Steam upload. Tests mock the executable; real GMad compatibility still requires a local installation.
+
+## RPC and Blender preflight batch
+
+- [Imperial Net v0.4.0](https://github.com/KylesWilliams/imperial-net): bounded request/response endpoints, schema-checked bodies, explicit request and recipient authorization, request correlation, timeouts, cancellation and mocked tests. Timeouts do not undo server-side work. No automatic retries or exactly-once guarantee.
+- [Imperial Model Tools v0.3.0](https://github.com/KylesWilliams/imperial-model-tools): optional Blender mesh audit panel, local JSON report of material slots, bone hierarchy summary and vertex influence/weight anomalies; calculation tests use mock objects. Real Blender installation and Source compilation remain unverified.
+
+Next acceptance: run an authorized RPC round trip and rejection/timeout on an isolated GMod server; install the Blender audit add-on and compare a known fixture mesh report against the Blender UI. Neither live acceptance test has been performed.
