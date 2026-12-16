@@ -41,3 +41,5 @@ Before combined staging tests, exercise migration re-runs and forced rollback wi
 ## Fifth development batch
 
 [Imperial Discord Bridge v0.1.0](https://github.com/KylesWilliams/imperial-discord-bridge) is now initialized with an opt-in outbound webhook queue, bounded delivery attempts, local secret configuration, disabled mentions and mocked queue tests. There is no inbound bot or automatic player logging. Live Discord/GMod testing is pending.
+
+- [Imperial CLI v0.3.0](https://github.com/KylesWilliams/imperial-cli): local GMA packaging through a user-selected trusted GMad executable, temporary addon staging, generated metadata, no overwrite and no Steam upload. Tests mock the executable; real GMad compatibility still requires a local installation.
