@@ -22,3 +22,11 @@ Next: live staging validation, fixes, release packaging and community feedback b
 - [Imperial DevKit](https://github.com/KylesWilliams/imperial-devkit): explicit per-channel payload-bit counters, reset/report commands and entity class aggregation. No automatic packet interception or wire-bandwidth measurement.
 
 These changes are development previews on main. Consult each Actions page for validation; engine acceptance remains outstanding.
+
+## Third development batch
+
+- [Imperial Net v0.3.0](https://github.com/KylesWilliams/imperial-net): explicit authorized server-to-client unicast, separate outbound channel IDs, recipient rate limiting, and mocked transport tests. Inbound names beginning with s2c_ are now reserved. RPC is not implemented.
+- [Imperial UI v0.3.0](https://github.com/KylesWilliams/imperial-ui): native checkbox, slider, tab and data-table wrappers, a second showcase (imperial_ui_controls), and mocked class registration tests. Native rendering is still unverified.
+- [Imperial Model Tools](https://github.com/KylesWilliams/imperial-model-tools): read-only SMD hierarchy comparison by bone and parent names.
+
+No live Garry's Mod or dedicated server validation has taken place. Use the staging integration guide when a disposable server is available.
