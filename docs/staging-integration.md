@@ -17,6 +17,10 @@ Use a separate clean Garry's Mod installation or disposable dedicated test serve
 | Imperial CLI | Scaffold a disposable addon, preview and package it | ZIP file list matches preview |
 | Asset Manager | Audit a disposable addon with duplicate fixtures | Read-only report and expected duplicate groups |
 
+## Discord Bridge smoke test
+
+Leave the bridge disabled by default. On an isolated server configure a dedicated private Discord test-channel webhook using the server-local data file. Enable the addon and publish one fixed non-sensitive fixture message from trusted server code. Verify delivery, disabled mentions and status counters. Disable the bridge after testing and remove or rotate the test webhook. Never paste credentials or real player data in test reports. Mock tests do not establish actual Discord delivery.
+
 ## Stage 2 — combined test
 
 Install the GLua addons together on staging. Check both server and client logs during startup and reconnect. Verify addon globals remain separate. Use a new local test database namespace. Test a deliberately authorized network message with non-sensitive fixture data and ensure the server still validates permissions and state.
