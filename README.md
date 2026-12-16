@@ -16,8 +16,7 @@ A collection of independent Garry's Mod and Source Engine developer tools. Most 
 | [imperial-database](https://github.com/KylesWilliams/imperial-database) | GLua | SQLite key-value store, bounded transactions and versioned migrations |
 | [imperial-net](https://github.com/KylesWilliams/imperial-net) | GLua | Bounded bidirectional messages and registration schema validation |
 | [imperial-loading](https://github.com/KylesWilliams/imperial-loading) | HTML | Loading page |
-
-Discord Bridge is planned; repository creation is pending.
+| [imperial-discord-bridge](https://github.com/KylesWilliams/imperial-discord-bridge) | GLua | Opt-in server-only Discord webhook queue |
 
 ## Guides
 
