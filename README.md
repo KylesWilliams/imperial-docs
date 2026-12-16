@@ -15,7 +15,7 @@ A collection of independent Garry's Mod and Source Engine developer tools. Most 
 | [imperial-asset-manager](https://github.com/KylesWilliams/imperial-asset-manager) | Python | Read-only inventory, duplicate audit and literal VMT texture references |
 | [imperial-database](https://github.com/KylesWilliams/imperial-database) | GLua | SQLite key-value store, bounded transactions and versioned migrations |
 | [imperial-net](https://github.com/KylesWilliams/imperial-net) | GLua | Bounded bidirectional messages, schema validation and request/response RPC |
-| [imperial-loading](https://github.com/KylesWilliams/imperial-loading) | HTML | Loading page |
+| [imperial-loading](https://github.com/KylesWilliams/imperial-loading) | HTML/CSS/JS | Theme-neutral loading interface, localized labels and genuine client file counts |
 | [imperial-discord-bridge](https://github.com/KylesWilliams/imperial-discord-bridge) | GLua | Opt-in server-only Discord webhook queue |
 
 ## Guides
