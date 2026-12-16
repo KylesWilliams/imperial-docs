@@ -7,11 +7,11 @@ A collection of independent Garry's Mod and Source Engine developer tools. Most 
 | Project | Technology | Current scope |
 |---|---|---|
 | [imperial-model-tools](https://github.com/KylesWilliams/imperial-model-tools) | Python | QC generation, SMD skeleton audits and optional Blender mesh preflight |
-| [imperial-devkit](https://github.com/KylesWilliams/imperial-devkit) | GLua | Opt-in instrumentation, network counters and entity aggregation |
+| [imperial-devkit](https://github.com/KylesWilliams/imperial-devkit) | GLua | Opt-in instrumentation, network counters, entity aggregation and frame-time metrics |
 | [imperial-ui](https://github.com/KylesWilliams/imperial-ui) | GLua | Client VGUI components, form controls and menus |
-| [imperial-test](https://github.com/KylesWilliams/imperial-test) | Lua / GLua | Synchronous runner, structural assertions, JSON reports |
+| [imperial-test](https://github.com/KylesWilliams/imperial-test) | Lua / GLua | Synchronous runner, structural assertions, JSON reports and scoped mocks |
 | [imperial-cli](https://github.com/KylesWilliams/imperial-cli) | Python | Realm-specific scaffolds, ZIP preview and local GMad packaging |
-| [imperial-localization](https://github.com/KylesWilliams/imperial-localization) | Lua / GLua | Translation catalogs, regional fallback and plural variants |
+| [imperial-localization](https://github.com/KylesWilliams/imperial-localization) | Lua / GLua | Translation catalogs, regional fallback, plural variants and local JSON |
 | [imperial-asset-manager](https://github.com/KylesWilliams/imperial-asset-manager) | Python | Read-only inventory, duplicate audit and literal VMT texture references |
 | [imperial-database](https://github.com/KylesWilliams/imperial-database) | GLua | SQLite key-value store, bounded transactions and versioned migrations |
 | [imperial-net](https://github.com/KylesWilliams/imperial-net) | GLua | Bounded bidirectional messages, schema validation and request/response RPC |
